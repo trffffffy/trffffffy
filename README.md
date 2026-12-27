@@ -1,4 +1,3 @@
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
@@ -29,13 +28,10 @@ currently_building: Allie
 <div align="center">
 
   <a href="https://github.com/trffffffy/Allie">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"
-              srcset="assets/allie-dark.svg">
-      <img src="assets/allie-light.svg"
-           alt="Allie — Your Mac, in the island."
-           width="100%">
-    </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/allie-dark.svg">
+    <img src="assets/allie-light.svg" alt="Allie — Your Mac, in the island." width="100%">
+  </picture>
   </a>
 
   <p>
@@ -68,16 +64,21 @@ currently_building: Allie
 
 <div align="center">
 
-  <img src="YOUR_CONTRIBUTION_ANIMATION_URL"
-       width="100%" alt="GitHub contribution activity">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/breakout-dark.svg">
+    <img src="assets/breakout-light.svg" alt="GitHub contribution activity" width="100%">
+  </picture>
 
   <br/>
 
-  <img src="YOUR_GITHUB_STATS_URL"
-       width="49%" alt="GitHub statistics">
-
-  <img src="YOUR_LANGUAGE_STATS_URL"
-       width="49%" alt="Most used languages">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats-light.svg" alt="GitHub statistics" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img src="assets/languages-light.svg" alt="Most used languages" width="49%">
+  </picture>
 
 </div>
 
@@ -85,4 +86,4 @@ currently_building: Allie
 
 <div align="center">
   <sub>Building things I wish existed.</sub>
-</div>
+</div>\
