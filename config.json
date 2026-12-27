@@ -1,18 +1,16 @@
 {
-  "name": "Your Name",
-  "username": "your-github-username",
-  "tagline": "I build for the web and the Mac",
-  "about": "Full-stack developer who also ships native macOS apps in Swift.",
-  "now": "Building my next macOS app",
+  "name": "Marwan",
+  "username": "trffffffy",
+  "tagline": "The developer behind Allie",
+  "about": "Full-stack developer who also builds native macOS apps in Swift.",
+  "now": "Building Allie",
   "stack": {
     "Web": ["TypeScript", "React", "Next.js", "CSS"],
     "Server": ["Node.js", "PostgreSQL", "Docker"],
     "Apple": ["Swift", "SwiftUI", "AppKit", "Xcode"]
   },
   "projects": [
-    {"name": "Project One", "what": "A menu bar app that does one thing well", "url": "https://github.com/", "tech": "SwiftUI"},
-    {"name": "Project Two", "what": "A full-stack web app with real users", "url": "https://github.com/", "tech": "Next.js"},
-    {"name": "Project Three", "what": "An API or tool you are proud of", "url": "https://github.com/", "tech": "Node.js"}
+    {"name": "Allie", "what": "My main project", "url": "https://github.com/trffffffy", "tech": "Swift"}
   ],
-  "links": {"LinkedIn": "https://linkedin.com/in/", "Portfolio": "https://example.com", "Email": "mailto:you@example.com"}
+  "links": {"GitHub": "https://github.com/trffffffy"}
 }
