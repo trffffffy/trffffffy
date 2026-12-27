@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Marwan, The developer behind Allie" width="100%"></picture>
+</div>
 
-<!--
-**trffffffy/trffffffy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer who also builds native macOS apps in Swift.
 
-Here are some ideas to get you started:
+### What I’m building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<a href="https://github.com/trffffffy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-0-dark.svg"><img src="assets/project-0-light.svg" alt="Allie: My main project" width="32%"></picture></a>
+</div>
+
+### Toolbox
+
+| | |
+|---|---|
+| **Web** | `TypeScript` `React` `Next.js` `CSS` |
+| **Server** | `Node.js` `PostgreSQL` `Docker` |
+| **Apple** | `Swift` `SwiftUI` `AppKit` `Xcode` |
+
+### A year of commits
+
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/build-dark.svg"><img src="assets/build-light.svg" alt="43 contributions in the last year" width="100%"></picture>
+
+<a href="https://github.com/trffffffy">GitHub</a>
+</div>
